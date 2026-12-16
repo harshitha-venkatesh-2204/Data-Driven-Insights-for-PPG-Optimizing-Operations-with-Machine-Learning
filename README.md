@@ -1,46 +1,45 @@
-# Optimizing Operations and Enhancing Experiences with Data Science and Machine Learning: PPG Dataset Insights 🎨
+<p><a href="https://github.com/harshitha-venkatesh-2204"><img src="https://raw.githubusercontent.com/harshitha-venkatesh-2204/harshitha-venkatesh-2204/main/assets/strip.svg" width="100%" alt="Harshitha Venkatesh"></a></p>
 
-This repository contains the analysis and machine learning models used to solve key business challenges at **PPG**. By leveraging data science and machine learning techniques, the project generates insights that optimize logistics, improve product design and quality, and enhance customer experiences.
+# Paint color regression and classification in R
 
-## 📝 Project Overview
+<p><img src="https://img.shields.io/badge/Course_project-cfc8e3?style=flat-square" alt="Course project"> <img src="https://img.shields.io/badge/R-f4e4a6?style=flat-square" alt="R"> <img src="https://img.shields.io/badge/tidyverse-bfe3cb?style=flat-square" alt="tidyverse"> <img src="https://img.shields.io/badge/caret-bfe3cb?style=flat-square" alt="caret"></p>
 
-This project, in association with the **University of Pittsburgh**, utilizes **regression** and **classification** tasks to generate valuable business insights. By analyzing color model inputs, the model predicts important paint properties and identifies popular paint products.
+R Markdown analyses of a paint color dataset. The inputs are color model values. One task predicts a continuous response and the other classifies a binary outcome.
 
-### Key Business Challenges Addressed:
-1. **Logistics Optimization**: Improving distribution and delivery efficiency.
-2. **Product Design & Quality Improvement**: Predicting paint properties and enhancing product features.
-3. **Customer Experience Enhancement**: Identifying popular paint products and tailoring offerings.
+## Overview
 
-### Machine Learning Tasks:
-- **Regression**: Predicting a key paint property based on color model inputs.
-- **Classification**: Identifying popular paint products using those inputs.
+The inputs are `R`, `G`, `B`, `Hue`, `Lightness` and `Saturation`. The work is split into five parts:
 
-## 🔧 Technologies and Skills
+| Part | What it covers |
+| --- | --- |
+| Exploratory data analysis | Distributions of the variables and how the inputs relate to the outputs |
+| Linear regression | Linear models, Bayesian linear models, predictions, and models tuned with 5 fold cross validation in caret |
+| Classification | Logistic regression, Bayesian logistic regression, predictions, and models tuned with repeated cross validation |
+| Interpretation | Input importance, input insights and prediction insights |
+| Holdout | Predictions for the holdout set |
 
-- **R**: Core programming language for data analysis and machine learning.
-- **Tidyverse**: Data manipulation and preprocessing.
-- **Classification**: Identifying popular products.
-- **Regression**: Predicting paint properties.
-- **Exploratory Data Analysis (EDA)**: Understanding patterns and relationships in the data.
+The tuned models include elastic net, neural network, random forest, gradient boosting, support vector machine and k nearest neighbors.
 
-## 🚀 Project Workflow
+## Contents
 
-1. **Data Preprocessing**:
-   - Data cleaning and preparation using `tidyverse` tools.
-   - Handling missing values and outliers.
+| File | Description |
+| --- | --- |
+| `Harshitha_Venkatesh_HAV41_EDA.Rmd` | Exploratory data analysis |
+| `Harshitha_Venkatesh_HAV41_LinearRegression.Rmd` | Regression |
+| `Harshitha_Venkatesh_HAV41_Classification.Rmd` | Classification |
+| `Harshitha_Venkatesh_HAV41_Interpretations.Rmd` | Interpretation |
+| `Harshitha_Venkatesh_HAV41_Holdout.Rmd` | Holdout predictions |
+| `*.html` | Each analysis rendered to HTML |
+| `*.png` | Two saved figures, one of them a ROC curve |
 
-2. **Exploratory Data Analysis (EDA)**:
-   - Visualizing trends and correlations between color model inputs and paint properties.
+## How to open
 
-3. **Regression Task**:
-   - Building regression models to predict paint properties from input data.
+Open the HTML files in a browser to read each analysis with its outputs. The training and holdout data are not included, so the `.Rmd` files cannot be rerun from this repository alone.
 
-4. **Classification Task**:
-   - Applying classification techniques to identify popular paint products.
+## Notes
 
-5. **Model Evaluation**:
-   - Using evaluation metrics (RMSE, accuracy, etc.) to assess model performance.
+The project was done in association with the University of Pittsburgh.
 
-## 📈 Results
+---
 
-The regression task provided accurate predictions of paint properties based on color model inputs, allowing for better quality control and product design. The classification model identified popular paint products, helping PPG target high-demand products and improve customer satisfaction.
+<sub>Part of <a href="https://github.com/harshitha-venkatesh-2204">Harshitha Venkatesh's work on GitHub</a>.</sub>
